@@ -73,8 +73,9 @@ The model showed an acceptable to good fit.
 ![Model fit](model-fit.png)
 
 ## Limitations
+- Convenience sampling means the households may not represent all of Santa Cruz, so the results should not be generalized to the whole municipality.
 - Survey data is self-reported, and the results show associations, not proven cause and effect.
-- Results apply to Santa Cruz, Laguna only.
+- Results apply to Santa Cruz, Laguna only, and to the 2021 to 2022 survey period.
 - The predictors are strongly correlated with each other, so individual effects should be read with caution.
 - Most fit indexes were acceptable rather than good.
 
