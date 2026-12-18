@@ -81,4 +81,4 @@ The model showed an acceptable to good fit.
 ## Files
 - `sem-path-diagram.png`, `sem-full-model.png`: model diagrams
 - `regression-results.png`, `model-fit.png`: result tables
-- `analysis.R`: R script (data not included) [include only if your school allows it]
+- `sem-analysis.R`: R script (data not included)
