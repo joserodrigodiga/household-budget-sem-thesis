@@ -41,10 +41,10 @@ The [full model with factor loadings](sem-full-model.png) is also available.
 **1. The predictors are strongly related (supported).** All three pairs correlate positively and significantly (p < .001):
 
 | Relationship | r | p-value |
-|---|---|
-| Demographic and Behavior | 0.666 | 0.000
-| Behavior and Organization | 0.757 | 0.000
-| Demographic and Organization | 0.696 | 0.000
+|---|---|---|
+| Demographic and Behavior | 0.666 | 0.000 |
+| Behavior and Organization | 0.757 | 0.000 |
+| Demographic and Organization | 0.696 | 0.000 |
 
 **2. Only behavior significantly predicted budget management effectiveness.**
 
